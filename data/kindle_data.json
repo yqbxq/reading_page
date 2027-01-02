@@ -151,33 +151,33 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 0,
+    "daysLeftInCurrentChallenge": 89,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 0,
     "achievementsDisplayAttributes": [
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_GoldReader_ac8cd0df-960b-3141-8675-e87eac63b93f.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2027WinterChallenge_GoldReader_f2583e5c-48d5-3378-8916-824ee9baf5a6.png",
         "quantity": 0,
         "title": "Gold Reader",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_SilverReader_71f910a5-b211-3544-967a-3fc78c94e6de.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2027WinterChallenge_SilverReader_76b111bf-15e7-3cef-961a-b4d3f9d284d4.png",
         "quantity": 0,
         "title": "Silver Reader",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bookish_4876ad16-8a20-36c5-8942-0e04d94b1361.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2027WinterChallenge_Bookish_9aff17bd-ef6e-3b45-89b1-ad309751c6d2.png",
         "quantity": 0,
         "title": "Bookish",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bibliophile_594da21e-a9a0-3027-8cb1-b02b0a0ee2e6.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2027WinterChallenge_Bibliophile_4f14c0f4-02f0-3cf0-b0c0-0231da5f800e.png",
         "quantity": 0,
         "title": "Bibliophile",
         "isUnrevealedMysteryAchievement": false,
